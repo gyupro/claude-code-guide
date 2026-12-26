@@ -64,7 +64,7 @@ claude-code-guide/
 
 ### Primary Deployment: Custom Domain
 - **Platform**: GitHub Pages with static export  
-- **URL**: `https://claude.develop-on.co.kr/`
+- **URL**: `https://gyupro.github.io/claude-code-guide/`
 - **Fallback URL**: `https://gyupro.github.io/claude-code-guide/`
 - **Trigger**: Automatic on push to `main` branch
 - **Build**: Static export with `output: 'export'` in Next.js config

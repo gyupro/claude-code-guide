@@ -1,3 +1,4 @@
+import { BASE_PATH, SITE_URL } from '@/constants/site';
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Noto_Sans_KR } from "next/font/google";
 import Script from "next/script";
@@ -45,7 +46,7 @@ export async function generateMetadata({
     'zh': 'zh_CN',
   };
 
-  const baseUrl = 'https://claude.develop-on.co.kr';
+  const baseUrl = SITE_URL;
   const currentUrl = `${baseUrl}/${locale}`;
   
   return {
@@ -108,15 +109,15 @@ export async function generateMetadata({
         'x-default': `${baseUrl}/en`,
       },
     },
-    manifest: '/manifest.json',
+    manifest: `${BASE_PATH}/manifest.json`,
     icons: {
       icon: [
-        { url: '/favicon.ico' },
-        { url: '/icon-16x16.png', sizes: '16x16', type: 'image/png' },
-        { url: '/icon-32x32.png', sizes: '32x32', type: 'image/png' },
+        { url: `${BASE_PATH}/favicon.ico` },
+        { url: `${BASE_PATH}/icon-16x16.png`, sizes: '16x16', type: 'image/png' },
+        { url: `${BASE_PATH}/icon-32x32.png`, sizes: '32x32', type: 'image/png' },
       ],
       apple: [
-        { url: '/apple-icon.png' },
+        { url: `${BASE_PATH}/apple-icon.png` },
       ],
     },
     verification: {
@@ -144,7 +145,7 @@ export default async function LocaleLayout({
     '@type': 'WebSite',
     name: dictionary.metadata?.title || 'Claude Code Guide',
     description: dictionary.metadata?.description || 'Master Claude Code with comprehensive guides and tutorials',
-    url: `https://claude.develop-on.co.kr/${locale}`,
+    url: `${SITE_URL}/${locale}`,
     inLanguage: locale,
     author: {
       '@type': 'Person',
@@ -156,14 +157,14 @@ export default async function LocaleLayout({
       name: 'Claude Code Guide',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://claude.develop-on.co.kr/banner.png'
+        url: `${SITE_URL}/banner.png`
       }
     },
     potentialAction: {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: `https://claude.develop-on.co.kr/${locale}/search?q={search_term_string}`
+        urlTemplate: `${SITE_URL}/${locale}/search?q={search_term_string}`
       },
       'query-input': 'required name=search_term_string'
     },
@@ -171,22 +172,22 @@ export default async function LocaleLayout({
       {
         '@type': 'WebPage',
         name: dictionary.navigation?.gettingStarted || 'Getting Started',
-        url: `https://claude.develop-on.co.kr/${locale}/getting-started`
+        url: `${SITE_URL}/${locale}/getting-started`
       },
       {
         '@type': 'WebPage',
         name: dictionary.navigation?.usageGuide || 'Usage Guide',
-        url: `https://claude.develop-on.co.kr/${locale}/usage-guide`
+        url: `${SITE_URL}/${locale}/usage-guide`
       },
       {
         '@type': 'WebPage',
         name: dictionary.navigation?.tutorials || 'Tutorials',
-        url: `https://claude.develop-on.co.kr/${locale}/tutorials`
+        url: `${SITE_URL}/${locale}/tutorials`
       },
       {
         '@type': 'WebPage',
         name: dictionary.navigation?.mcp || 'MCP Protocol',
-        url: `https://claude.develop-on.co.kr/${locale}/mcp`
+        url: `${SITE_URL}/${locale}/mcp`
       }
     ]
   };
@@ -200,7 +201,7 @@ export default async function LocaleLayout({
         '@type': 'ListItem',
         position: 1,
         name: dictionary.navigation?.home || 'Home',
-        item: `https://claude.develop-on.co.kr/${locale}`
+        item: `${SITE_URL}/${locale}`
       }
     ]
   };
@@ -208,11 +209,11 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} suppressHydrationWarning>
       <head>
-        <link rel="alternate" hrefLang="x-default" href="https://claude.develop-on.co.kr/en" />
-        <link rel="alternate" hrefLang="en" href="https://claude.develop-on.co.kr/en" />
-        <link rel="alternate" hrefLang="ko" href="https://claude.develop-on.co.kr/ko" />
-        <link rel="alternate" hrefLang="ja" href="https://claude.develop-on.co.kr/ja" />
-        <link rel="alternate" hrefLang="zh" href="https://claude.develop-on.co.kr/zh" />
+        <link rel="alternate" hrefLang="x-default" href={`${SITE_URL}/en`} />
+        <link rel="alternate" hrefLang="en" href={`${SITE_URL}/en`} />
+        <link rel="alternate" hrefLang="ko" href={`${SITE_URL}/ko`} />
+        <link rel="alternate" hrefLang="ja" href={`${SITE_URL}/ja`} />
+        <link rel="alternate" hrefLang="zh" href={`${SITE_URL}/zh`} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

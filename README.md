@@ -12,7 +12,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Powered by Next.js](https://img.shields.io/badge/Powered%20by-Next.js%2015-black)](https://nextjs.org/)
 
-🌐 **Live Site**: [https://claude.develop-on.co.kr/](https://claude.develop-on.co.kr/)  
+🌐 **Live Site**: [https://gyupro.github.io/claude-code-guide/](https://gyupro.github.io/claude-code-guide/)  
 🌐 **Fallback URL**: [https://gyupro.github.io/claude-code-guide/](https://gyupro.github.io/claude-code-guide/)
 
 </div>
@@ -741,7 +741,7 @@ This project is based on the open-source project from [hellovibe.io](https://hel
 
 - **Maintainer**: gyupro89@gmail.com
 - **GitHub**: [https://github.com/gyupro/claude-code-guide](https://github.com/gyupro/claude-code-guide)
-- **Website**: [https://claude.develop-on.co.kr/](https://claude.develop-on.co.kr/)
+- **Website**: [https://gyupro.github.io/claude-code-guide/](https://gyupro.github.io/claude-code-guide/)
 
 ---
 

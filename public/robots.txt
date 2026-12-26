@@ -2,7 +2,7 @@
 # Last updated: 2025-01-15
 
 # Sitemap Location
-Sitemap: https://claude.develop-on.co.kr/sitemap.xml
+Sitemap: https://gyupro.github.io/claude-code-guide/sitemap.xml
 
 # Allow legitimate search engines with crawl delay
 User-agent: Googlebot
@@ -132,4 +132,4 @@ Disallow: /admin/
 Disallow: /private/
 
 # Sitemap location
-Sitemap: https://claude.develop-on.co.kr/sitemap.xml
+Sitemap: https://gyupro.github.io/claude-code-guide/sitemap.xml

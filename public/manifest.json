@@ -2,20 +2,20 @@
   "name": "Claude Code Guide - AI Coding Assistant Guide",
   "short_name": "Claude Guide",
   "description": "Comprehensive multilingual guide for mastering AI-assisted coding with Claude Code",
-  "start_url": "/",
+  "start_url": "/claude-code-guide/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#0f172a",
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "/icon-192.png",
+      "src": "/claude-code-guide/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/icon-512.png",
+      "src": "/claude-code-guide/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
@@ -24,6 +24,6 @@
   "categories": ["education", "developer", "productivity"],
   "lang": "en",
   "dir": "ltr",
-  "scope": "/",
+  "scope": "/claude-code-guide/",
   "prefer_related_applications": false
 }

@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { BASE_PATH } from "./src/constants/site";
 
 const nextConfig: NextConfig = {
   output: 'export',
@@ -6,7 +7,7 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  // basePath and assetPrefix removed for custom domain deployment
+  basePath: BASE_PATH,
 
   // Remove experimental appDir as it's now default in Next.js 15
 

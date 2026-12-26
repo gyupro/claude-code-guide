@@ -1,5 +1,6 @@
 'use client';
 
+import { BASE_PATH } from '@/constants/site';
 import { useState } from 'react';
 import NavigationHeader from '@/components/NavigationHeader';
 import MobileMenu from '@/components/MobileMenu';
@@ -610,7 +611,7 @@ export default function MCPClient({ locale, dictionary }: MCPClientProps) {
           
           <div className="flex flex-col sm:flex-row gap-4">
             <a 
-              href={`/${locale}/tutorials`}
+              href={`${BASE_PATH}/${locale}/tutorials`}
               className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-3 rounded-lg font-medium hover:shadow-lg transition-all text-center"
             >
               {dictionary.mcp?.practicalUsage?.startTutorials || 'Start Tutorial'}

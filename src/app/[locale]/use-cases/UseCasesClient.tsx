@@ -1,5 +1,6 @@
 'use client';
 
+import { BASE_PATH } from '@/constants/site';
 import NavigationHeader from '@/components/NavigationHeader';
 import MobileMenu from '@/components/MobileMenu';
 import { useNavigationMenu } from '@/hooks/useNavigationMenu';
@@ -424,10 +425,10 @@ export default function UseCasesClient({ locale, dictionary }: UseCasesClientPro
               {dictionary.useCases.cta.description}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href={`/${locale}/getting-started`} className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-3 rounded-lg font-medium hover:shadow-lg transition-all">
+              <a href={`${BASE_PATH}/${locale}/getting-started`} className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-3 rounded-lg font-medium hover:shadow-lg transition-all">
                 {dictionary.useCases.cta.getStarted}
               </a>
-              <a href={`/${locale}/usage-guide`} className="border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 px-8 py-3 rounded-lg font-medium hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+              <a href={`${BASE_PATH}/${locale}/usage-guide`} className="border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 px-8 py-3 rounded-lg font-medium hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
                 {dictionary.useCases.cta.usageGuide}
               </a>
             </div>

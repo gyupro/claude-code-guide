@@ -1,5 +1,6 @@
 'use client';
 
+import { BASE_PATH } from '@/constants/site';
 import { type Locale } from '@/lib/i18n/config';
 import { type Dictionary } from '@/lib/i18n/dictionaries';
 
@@ -29,13 +30,13 @@ export default function HomePageClient({ locale, dictionary }: HomePageClientPro
                 
                 <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 lg:gap-6 lg:justify-start justify-center">
                   <a 
-                    href={`/${locale}/getting-started`}
+                    href={`${BASE_PATH}/${locale}/getting-started`}
                     className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-5 sm:px-6 lg:px-8 py-3 sm:py-3.5 lg:py-4 rounded-lg font-medium text-sm sm:text-base lg:text-lg hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-300 transform hover:-translate-y-0.5 touch-manipulation"
                   >
                     {(dictionary.home as any).getStarted}
                   </a>
                   <a 
-                    href={`/${locale}/usage-guide`}
+                    href={`${BASE_PATH}/${locale}/usage-guide`}
                     className="border-2 border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 px-5 sm:px-6 lg:px-8 py-3 sm:py-3.5 lg:py-4 rounded-lg font-medium text-sm sm:text-base lg:text-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors touch-manipulation"
                   >
                     {(dictionary.home as any).learnMore}
@@ -47,7 +48,7 @@ export default function HomePageClient({ locale, dictionary }: HomePageClientPro
               <div className="relative order-1 lg:order-2">
                 <div className="relative max-w-sm sm:max-w-md lg:max-w-none mx-auto">
                   <img 
-                    src="/banner.png" 
+                    src={`${BASE_PATH}/banner.png`} 
                     alt={(dictionary.common as any).bannerAlt}
                     className="w-full h-auto rounded-lg sm:rounded-xl shadow-xl lg:shadow-2xl"
                   />
@@ -195,7 +196,7 @@ export default function HomePageClient({ locale, dictionary }: HomePageClientPro
                 <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-4 sm:mb-6 leading-relaxed">
                   {(dictionary.home as any).useCases.codeReview.description}
                 </p>
-                <a href={`/${locale}/use-cases`} className="text-blue-600 dark:text-blue-400 font-medium hover:underline text-sm sm:text-base touch-manipulation">
+                <a href={`${BASE_PATH}/${locale}/use-cases`} className="text-blue-600 dark:text-blue-400 font-medium hover:underline text-sm sm:text-base touch-manipulation">
                   {(dictionary.home as any).useCases.codeReview.linkText}
                 </a>
               </div>
@@ -214,7 +215,7 @@ export default function HomePageClient({ locale, dictionary }: HomePageClientPro
                 <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-4 sm:mb-6 leading-relaxed">
                   {(dictionary.home as any).useCases.testGeneration.description}
                 </p>
-                <a href={`/${locale}/tutorials`} className="text-green-600 dark:text-green-400 font-medium hover:underline text-sm sm:text-base touch-manipulation">
+                <a href={`${BASE_PATH}/${locale}/tutorials`} className="text-green-600 dark:text-green-400 font-medium hover:underline text-sm sm:text-base touch-manipulation">
                   {(dictionary.home as any).useCases.testGeneration.linkText}
                 </a>
               </div>
@@ -233,7 +234,7 @@ export default function HomePageClient({ locale, dictionary }: HomePageClientPro
                 <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-4 sm:mb-6 leading-relaxed">
                   {(dictionary.home as any).useCases.documentation.description}
                 </p>
-                <a href={`/${locale}/tips`} className="text-orange-600 dark:text-orange-400 font-medium hover:underline text-sm sm:text-base touch-manipulation">
+                <a href={`${BASE_PATH}/${locale}/tips`} className="text-orange-600 dark:text-orange-400 font-medium hover:underline text-sm sm:text-base touch-manipulation">
                   {(dictionary.home as any).useCases.documentation.linkText}
                 </a>
               </div>
@@ -252,7 +253,7 @@ export default function HomePageClient({ locale, dictionary }: HomePageClientPro
                 <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-4 sm:mb-6 leading-relaxed">
                   {(dictionary.home as any).useCases.debugging.description}
                 </p>
-                <a href={`/${locale}/getting-started`} className="text-purple-600 dark:text-purple-400 font-medium hover:underline text-sm sm:text-base touch-manipulation">
+                <a href={`${BASE_PATH}/${locale}/getting-started`} className="text-purple-600 dark:text-purple-400 font-medium hover:underline text-sm sm:text-base touch-manipulation">
                   {(dictionary.home as any).useCases.debugging.linkText}
                 </a>
               </div>

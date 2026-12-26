@@ -1,5 +1,6 @@
 'use client';
 
+import { BASE_PATH } from '@/constants/site';
 import { useState } from 'react';
 import NavigationHeader from '@/components/NavigationHeader';
 import MobileMenu from '@/components/MobileMenu';
@@ -411,10 +412,10 @@ export default function GettingStartedClient({ locale, dictionary }: GettingStar
               </div>
             </div>
             <div className="flex flex-col sm:flex-row gap-4 mt-6">
-              <a href={`/${locale}`} className="bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition-colors text-center">
+              <a href={`${BASE_PATH}/${locale}`} className="bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition-colors text-center">
                 {dictionary.gettingStarted.nextSteps.backToHome}
               </a>
-              <a href={`/${locale}/usage-guide`} className="border border-blue-300 dark:border-blue-600 text-blue-600 dark:text-blue-400 px-6 py-3 rounded-lg font-medium hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-colors text-center">
+              <a href={`${BASE_PATH}/${locale}/usage-guide`} className="border border-blue-300 dark:border-blue-600 text-blue-600 dark:text-blue-400 px-6 py-3 rounded-lg font-medium hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-colors text-center">
                 {dictionary.navigation.usageGuide}
               </a>
             </div>

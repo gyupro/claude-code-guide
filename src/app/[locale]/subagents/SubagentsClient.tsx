@@ -1,5 +1,6 @@
 'use client';
 
+import { BASE_PATH } from '@/constants/site';
 import { useState } from 'react';
 import NavigationHeader from '@/components/NavigationHeader';
 import MobileMenu from '@/components/MobileMenu';
@@ -562,13 +563,13 @@ tools:
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href={`/${locale}/getting-started`}
+                href={`${BASE_PATH}/${locale}/getting-started`}
                 className="bg-white text-blue-600 px-8 py-3 rounded-lg font-medium hover:bg-blue-50 transition-colors"
               >
                 {dictionary.common?.getStarted || 'Get Started'}
               </a>
               <a
-                href={`/${locale}/usage-guide`}
+                href={`${BASE_PATH}/${locale}/usage-guide`}
                 className="border-2 border-white text-white px-8 py-3 rounded-lg font-medium hover:bg-white/10 transition-colors"
               >
                 {dictionary.navigation?.usageGuide || 'Usage Guide'}
